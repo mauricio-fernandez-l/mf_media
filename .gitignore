@@ -1,0 +1,6 @@
+data*
+.venv*
+dev*
+.vscode*
+__pycache__*
+*egg-info*

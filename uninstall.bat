@@ -1,0 +1,9 @@
+@echo off
+echo Removing virtual environment and uninstalling dependencies...
+if exist .venv rmdir /s /q .venv
+echo Removing egg files...
+for /d %%d in (*.egg-info) do rmdir /s /q "%%d"
+echo Removing GUI shortcut from desktop ...
+if exist "%USERPROFILE%\Desktop\MF Media.lnk" del "%USERPROFILE%\Desktop\MF Media.lnk"
+echo Done.
+pause

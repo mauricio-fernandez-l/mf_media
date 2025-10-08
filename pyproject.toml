@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mf_media"
+version = "2025.10.7"
+description = "Personal package for media manipulation, e.g., reorganizing a folder with subfolders, photos and videos or compressing files."
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "pillow",
+    "moviepy",
+    "pandas",
+    "hachoir",
+    "tqdm",
+    "customtkinter"
+]
+
+[project.scripts]
+mf_media = "mf_media.__main__:main"
+mf_media_gui = "mf_media.gui:main"
+
+[tool.setuptools.packages.find]
+include = ["mf_media"]
+
+[tool.setuptools.package-data]
+"mf_media" = ["assets/*.png"]
